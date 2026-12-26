@@ -1,58 +1,161 @@
 ---
 import BaseHead from '../components/BaseHead.astro';
-import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
-import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
+import Footer from '../components/Footer.astro';
+import { SITE_TITLE, SITE_DESCRIPTION } from '../consts';
 ---
 
 <!doctype html>
 <html lang="en">
 	<head>
 		<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
+		<style>
+			.hero {
+				background: linear-gradient(135deg, #14213d 0%, #1d3557 100%);
+				color: #faf8f5;
+				padding: 2.75rem 2.25rem;
+				border-radius: 12px;
+				border-bottom: 5px solid #b8860b;
+				box-shadow: 0 10px 25px rgba(20, 33, 61, 0.15);
+				margin-bottom: 2.5rem;
+			}
+			.hero-badge {
+				display: inline-block;
+				background: rgba(184, 134, 11, 0.2);
+				color: #f3c64f;
+				border: 1px solid #b8860b;
+				padding: 0.25rem 0.75rem;
+				border-radius: 999px;
+				font-size: 0.8rem;
+				font-weight: 600;
+				letter-spacing: 0.05em;
+				text-transform: uppercase;
+				margin-bottom: 1rem;
+			}
+			.hero h1 {
+				color: #ffffff;
+				font-size: 2.5rem;
+				margin-bottom: 1rem;
+			}
+			.hero p {
+				color: #e5e7eb;
+				font-size: 1.1rem;
+				line-height: 1.65;
+			}
+			.hero strong {
+				color: #f3c64f;
+			}
+			.hero-btn {
+				display: inline-block;
+				margin-top: 1rem;
+				padding: 0.85rem 1.75rem;
+				background-color: #b8860b;
+				color: #ffffff !important;
+				text-decoration: none;
+				font-weight: 700;
+				font-size: 1rem;
+				border-radius: 6px;
+				transition: background-color 0.2s ease, transform 0.15s ease;
+			}
+			.hero-btn:hover {
+				background-color: #9a7009;
+				transform: translateY(-2px);
+			}
+			.quote-box {
+				background: #ffffff;
+				border-left: 5px solid #b8860b;
+				padding: 1.5rem 1.75rem;
+				border-radius: 0 10px 10px 0;
+				box-shadow: 0 4px 14px rgba(20, 33, 61, 0.06);
+				margin-bottom: 2.75rem;
+			}
+			.quote-box p {
+				font-family: 'Georgia', serif;
+				font-style: italic;
+				font-size: 1.25rem;
+				color: #14213d;
+				margin: 0 0 0.5rem 0;
+			}
+			.quote-box span {
+				font-size: 0.9rem;
+				font-weight: 600;
+				color: #b8860b;
+			}
+			.section-title {
+				font-size: 1.6rem;
+				margin-bottom: 1.25rem;
+				border-bottom: 2px solid #e5e7eb;
+				padding-bottom: 0.5rem;
+			}
+			.principles-grid {
+				display: grid;
+				grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+				gap: 1.25rem;
+			}
+			.card {
+				background: #ffffff;
+				border: 1px solid #e5e7eb;
+				border-top: 4px solid #14213d;
+				border-radius: 8px;
+				padding: 1.35rem;
+				text-decoration: none;
+				transition: transform 0.2s ease, border-top-color 0.2s ease, box-shadow 0.2s ease;
+				display: block;
+			}
+			.card:hover {
+				transform: translateY(-3px);
+				border-top-color: #b8860b;
+				box-shadow: 0 8px 20px rgba(20, 33, 61, 0.08);
+			}
+			.card h3 {
+				font-size: 1.25rem;
+				margin-bottom: 0.5rem;
+			}
+			.card p {
+				font-size: 0.95rem;
+				color: #4b5563;
+				margin: 0;
+				line-height: 1.55;
+			}
+		</style>
 	</head>
 	<body>
 		<Header />
 		<main>
-			<h1>🧑‍🚀 Hello, Astronaut!</h1>
-			<p>
-				Welcome to the official <a href="https://astro.build/">Astro</a> blog starter template. This
-				template serves as a lightweight, minimally-styled starting point for anyone looking to
-				build a personal website, blog, or portfolio with Astro.
-			</p>
-			<p>
-				This template comes with a few integrations already configured in your{' '}
-				<code>astro.config.mjs</code> file. You can customize your setup with{' '}
-				<a href="https://astro.build/integrations">Astro Integrations</a> to add tools like
-				Tailwind, React, or Vue to your project.
-			</p>
-			<p>Here are a few ideas on how to get started with the template:</p>
-			<ul>
-				<li>
-					Edit this page in <code>src/pages/index.astro</code>
-				</li>
-				<li>
-					Edit the site header items in <code>src/components/Header.astro</code>
-				</li>
-				<li>
-					Add your name to the footer in <code>src/components/Footer.astro</code>
-				</li>
-				<li>
-					Check out the included blog posts in <code>src/content/blog/</code>
-				</li>
-				<li>
-					Customize the blog post page layout in <code>src/layouts/BlogPost.astro</code>
-				</li>
-			</ul>
-			<p>
-				Have fun! If you get stuck, remember to{' '}
-				<a href="https://docs.astro.build/">read the docs</a> or{' '}
-				<a href="https://astro.build/chat">join us on Discord</a> to ask questions.
-			</p>
-			<p>
-				Looking for a blog template with a bit more personality? Check out{' '}
-				<a href="https://github.com/Charca/astro-blog-template">astro-blog-template</a> by{' '}
-				<a href="https://twitter.com/Charca">Maxi Ferreira</a>.
-			</p>
+			<section class="hero">
+				<span class="hero-badge">Timeless Success Philosophy</span>
+				<h1>Napoleon Hill's Speeches &amp; Principles</h1>
+				<p>
+					Welcome to <strong>Napoleon Hill Mindset</strong>—a collection of practical lessons,
+					reflections, and timeless success principles drawn from Napoleon Hill's speeches and writings.
+				</p>
+				<a href="/blog" class="hero-btn">Read the Latest Articles →</a>
+			</section>
+
+			<div class="quote-box">
+				<p>"Whatever the mind of man can conceive and believe, it can achieve."</p>
+				<span>— Napoleon Hill</span>
+			</div>
+
+			<h2 class="section-title">Core Success Principles</h2>
+			<div class="principles-grid">
+				<a href="/blog/definiteness-of-purpose" class="card">
+					<h3>1. Definiteness of Purpose</h3>
+					<p>Discover the starting point of all achievement by defining a clear, burning major goal.</p>
+				</a>
+				<a href="/blog" class="card">
+					<h3>2. Mastery of Thought</h3>
+					<p>Learn how disciplined autosuggestion and mental focus shape your daily reality.</p>
+				</a>
+				<a href="/blog" class="card">
+					<h3>3. Turning Defeat into Opportunity</h3>
+					<p>Every adversity carries with it the seed of an equivalent or greater benefit.</p>
+				</a>
+				<a href="/blog" class="card">
+					<h3>4. Going the Extra Mile</h3>
+					<p>Build lasting momentum by consistently rendering more and better service than expected.</p>
+				</a>
+			</div>
 		</main>
 		<Footer />
 	</body>
