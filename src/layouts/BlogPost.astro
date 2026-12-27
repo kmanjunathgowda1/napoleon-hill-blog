@@ -37,17 +37,30 @@ const { title, description, pubDate, updatedDate, heroImage } = Astro.props;
 				color: rgb(var(--gray-dark));
 			}
 			.title {
-				margin-bottom: 1em;
-				padding: 1em 0;
-				text-align: center;
-				line-height: 1;
+				margin-bottom: 2em;
+				padding: 1.5em 1.25em;
+				text-align: left;
+				line-height: 1.25;
+				background: linear-gradient(135deg, #f7f3e8 0%, #efe7d3 100%);
+				border: 1px solid #d4af37;
+				border-left: 6px solid #b8860b;
+				boder-radius: 12px;
+				box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
 			}
 			.title h1 {
-				margin: 0 0 0.5em 0;
+				margin: 0 0 0.4em 0;
+				font-size: clamp(1.6em, 5vw, 2.4rem);
+				line-height: 1.25;
+				color: #1f2421;
+				word-break: normal;
+				overflow-wrap: break-word;
 			}
 			.date {
 				margin-bottom: 0.5em;
-				color: rgb(var(--gray));
+				font-size: 0.9rem;
+				font-weight: 600;
+				color: #8a6508;
+
 			}
 			.last-updated-on {
 				font-style: italic;
